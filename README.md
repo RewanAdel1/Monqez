@@ -1,6 +1,6 @@
 # Monqez
 # 📎 Project Name: Monqez — Your Trusted Companion on Every Road
-# 📎 Figma Link: [Monqez — File](https://www.figma.com/design/h4wlAX4MzSPb2L0eck9Heh/MONQEZ?node-id=0-1&t=OENZTCKwUqualUYe-1)
+# 📎 Monqez File: [Figma link](https://www.figma.com/design/h4wlAX4MzSPb2L0eck9Heh/MONQEZ?node-id=0-1&t=OENZTCKwUqualUYe-1)
 
 
 ## 📌 Project Overview
